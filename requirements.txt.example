@@ -1,0 +1,31 @@
+# Student Gradebook - Dependencias
+
+# Versión mínima de Python requerida
+# python>=3.8
+
+# Base de datos
+# SQLite viene incluido con Python, pero si quieres usar un ORM:
+sqlalchemy>=2.0.0
+
+# Seguridad
+bcrypt>=4.0.0
+
+# Generación de PDFs
+reportlab>=4.0.0
+
+# Gráficos
+matplotlib>=3.7.0
+pillow>=10.0.0
+
+# Testing (opcional, para desarrollo)
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Herramientas de desarrollo (opcional)
+black>=23.0.0  # Formateador de código
+flake8>=6.0.0  # Linter de código
+mypy>=1.5.0    # Type checking
+
+# Nota: tkinter viene incluido con Python en la mayoría de distribuciones
+# Si no está disponible, instálalo según tu sistema operativo
+

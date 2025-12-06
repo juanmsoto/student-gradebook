@@ -1,0 +1,11 @@
+# Student Gradebook - Dependencias
+
+# Seguridad
+bcrypt>=4.0.0
+
+# Generación de PDFs
+reportlab>=4.0.0
+
+# Gráficos
+matplotlib>=3.7.0
+pillow>=10.0.0
