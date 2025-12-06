@@ -1,0 +1,46 @@
+course_id,course_name,instructor
+ENG101,English 1,Prof. Alvaro
+GUA101,Guarani,Prof. Alvaro
+CALC101,Calculus 1,Prof. Alvaro
+PHYS101,Physics 1,Prof. Chen
+PL101,Physics Lab,Prof. Alvaro
+PLG101,Programming Language,Prof. Ruan
+CS101,Computer Science,Prof. Ruan
+CHIN101,Chinese 1,Prof. Lin
+CHEL101,Chemistry Lab 1,Prof. Alvaro
+LINE202,Linear Algebra,Prof. Alvaro
+ENGD202,Engineering Drawing,Prof. Alvaro
+CHIN202,Chinese 2,Prof. Lin
+ENG202,English 2,Prof. Alvaro
+CALC202,Calculus 2,Prof. Alvaro
+PHYS202,Physics 2,Prof. Chen
+PL202,Physics Lab 2,Prof. Alvaro
+PRST102,Probability And Statistics,Prof. Alvaro
+ERGO103,Ergonomics,Prof. Raymond
+IIE103,Introduction To Industrial Engineering,Prof. Barbara
+DATA103,Data Structures,Prof. Zkey
+OOP103,Object Oriented Programming,Prof. Zkey
+WS103,Work Study,Prof. Barbara
+CHIN303,Chinese 3,Prof. Lin
+ENG303,English 3,Prof. Alvaro
+ECEN104,Economics Engineering,Prof. Alvaro
+PROT104,Probability Theory,Prof. Alvaro
+PPC104,Production Planifcation And Control,Prof. Alvaro
+INDA104,Industrial Accounting,Prof. Alvaro
+QCTR104,Quality Control,Prof. Alvaro
+CHIN404,Chinese 4,Prof. Lin
+ENG404,English 4,Prof. Alvaro
+MAPR105,Manufacturing Processes,Prof. Alvaro
+OPRE105,Operation Research 1,Prof. Alvaro
+IMS105,Information Management Systems,Prof. Alvaro
+ECOM105,E-Commerce,Prof. Alvaro
+ENST105,Engineering Statistics,Prof. Alvaro
+OPRE206,Operation Research 2,Prof. Alvaro
+SIMU106,Simulation,Prof. Alvaro
+SUCH106,Supply Chains,Prof. Alvaro
+DAMI107,Data Mining Applications,Prof. Alvaro
+INTH107,Inventory Theory,Prof. Alvaro
+SYSA107,System Analysis,Prof. Alvaro
+FIEP107,Final Engineering Project 1,Prof. Alvaro
+FIEP208,Final Engineering Project 2,Prof. Alvaro
+BDAN108,Big Data Analytics,Prof. Alvaro
